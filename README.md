@@ -3,7 +3,7 @@
 ### Founder & Principal Architect @ AstroMind | Principal Adversarial Architect
 *Autonomous Aerospace Systems (SDA) • Flight Dynamics • Hyperscale Cloud Security*
 
-📍 Hyderabad, India &nbsp;|&nbsp; ✉️ [bandabadri08@gmail.com](mailto:bandabadri08@gmail.com) &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/g-yoga-bhanu-prakash-6a6347308/)
+📍 Hyderabad, India &nbsp;|&nbsp; ✉️ [bandabadri08@gmail.com](mailto:bandabadri08@proton.me) &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/g-yoga-bhanu-prakash-6a6347308/)
 
 ---
 
